@@ -132,3 +132,13 @@ The model explains approximately 90.18% of the variation in writing scores on th
 
 GitHub: https://github.com/bamnoliya01
 
+## Application Screenshots
+
+### Student Performance Predictor App
+
+![Student Performance Predictor](s_m_pred.png)
+
+### Prediction Output
+
+![Prediction Output](stud_mark_pred.png)
+
